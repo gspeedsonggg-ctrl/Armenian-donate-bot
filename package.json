@@ -1,0 +1,12 @@
+{
+  "name": "telegram-donate-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for game donations (Free Fire, Standoff, Black Russia, Grand Mobile)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.14.0"
+  }
+}
