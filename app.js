@@ -1,5 +1,5 @@
 const { Telegraf } = require('telegraf');
-const bot = new Telegraf('YOUR_BOT_TOKEN_HERE'); // <<-- Փոխարինեք ձեր տոկենով
+const bot = new Telegraf('8191995619:AAF651sHmYhio8YXIvErTQlyv1cakFx56mo'); // <<-- Փոխարինեք ձեր տոկենով
 
 // --- Մենյուներ ---
 const mainMenu = {
